@@ -2,15 +2,11 @@ export type PublicationStatus = 'published' | 'accepted';
 
 export type Publication = {
   title: string;
-  /** Full conference name */
   venue: string;
-  /** Short name shown on the placeholder cover, e.g. "ICIMCIS 2026" */
   shortVenue: string;
   status: PublicationStatus;
   role: string;
-  /** Link to the paper (leave out until it's published) */
   url?: string;
-  /** Cover image (leave out to show a placeholder cover) */
   image?: string;
   description: string;
 };
@@ -20,7 +16,6 @@ export const STATUS_LABEL: Record<PublicationStatus, string> = {
   accepted: 'Accepted · To appear',
 };
 
-/** Newest first */
 export const publications: Publication[] = [
   {
     title:
